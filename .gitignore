@@ -1,6 +1,40 @@
-.env
-rag_venv/
+# Python
 __pycache__/
-*.pyc
-.ipynb_checkpoints/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+rag_venv/
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# ChromaDB
+chroma_langchain_db/
+data/chroma_langchain_db/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
 .DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Generated reports
+deviation_report_*.docx
+
+# Data (add your own CSV)
+data/data.csv
+data/deviations.csv

@@ -1,3 +1,17 @@
 pandas
 numpy
 matplotlib
+scikit-learn
+pydantic
+
+# Langchain specifics
+langchain 
+langchain-core
+langchain-text-splitters 
+langchain-community
+langchain_google_genai
+langchain-chroma
+faiss-cpu
+langchain-huggingface 
+sentence-transformers
+python-docx
