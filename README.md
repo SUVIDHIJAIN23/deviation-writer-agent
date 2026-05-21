@@ -115,7 +115,7 @@ References are cited selectively based on deviation type — a cleaning deviatio
 
 ## Example Output
 
-Starting from: *"Cleaning deviation on filter dryer FD-05 at Riverview. Visual inspection failure on the top dome."*
+Starting from: *"Cleaning deviation on ABC. Visual inspection failure on the top dome."*
 
 The agent:
 1. Collected product, batch, swab results, recurrence history, spray ball status, and validation classification across 3 clarification rounds
